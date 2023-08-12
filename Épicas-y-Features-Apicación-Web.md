@@ -1,16 +1,16 @@
 ## Épica 1: Selección de Candidatos
 
 ### Feature 1: Búsqueda de candidatos por habilidades técnicas y blandas
-Descripción
+Debe haber un modulo que permita navegar entre los distintos candidatos permitiendo filtrarlos por sus distintas habilidades y características. 
 
 ### Feature 2: Realización de exámenes técnicos adaptativos
-Descripción
+La Aplicación debe contener exámenes que según las preguntas que el candidato conteste de forma correcta, vaya incrementando el nivel de dificultas de las preguntas que restan. 
 
 ### Feature 3: Evaluación de habilidades blandas y personalidad de los candidatos
-Descripción
+El modulo de preguntas debe estar en la capacidad de medir las habilidades blandas y personalidad de los candidatos para garantizar la adaptación con el equipo de trabajo. 
 
 ### Feature 4: Creación de grupos de trabajo con candidatos seleccionados
-Descripción
+El modulo de proyectos, debe permitir integrar a los candidatos, empleados nuevos y funcionarios externos de ABC a los distintos proyectos que tenga la empresa. 
 
 ## Épica 2: Gestión de Contratos y Pagos
 
