@@ -1,30 +1,30 @@
 ## Épica 1: Interacción con Candidatos
 
 ### Feature 1: Registro de candidatos desde la app
-Descripción
+Permite a los candidatos registrarse en la aplicación móvil para acceder a las funcionalidades de la aplicación.
 
 ### Feature 2: Consulta de entrevistas programadas y resultados desde la app
-Descripción
+Permite a los candidatos ver las entrevistas que han sido programadas y los resultados de las mismas.
 
-### Feature 3: Realización de pruebas técnicas desde la app
-Descripción
+### Feature 3: Realización de pruebas sicológicas desde la app
+Permite a los candidatos realizar pruebas sicológicas desde la aplicación móvil.
 
 ## Épica 2: Interacción con Empresas
 
 ### Feature 1: Registro de empresas desde la app
-Descripción
+Permite a las empresas registrarse en la aplicación móvil para acceder a las funcionalidades de la aplicación.
 
 ### Feature 2: Creación de proyectos y asignación de candidatos desde la app
-Descripción
+Permite a las empresas crear proyectos y asignar candidatos a los mismos desde la aplicación móvil.
 
 ### Feature 3: Consulta de contratos y pagos desde la app
-Descripción
+Permite a las empresas consultar los contratos y pagos asociados a los proyectos desde la aplicación móvil.
 
 ## Épica 3: Evaluación de Desempeño
 
 ### Feature 1: Evaluación periódica de desempeño de los candidatos desde la app
-Descripción
+Permite a las empresas realizar evaluaciones periódicas del desempeño de los candidatos desde la aplicación móvil.
 
 ### Feature 2: Registro de calificaciones y comentarios de las empresas contratantes desde la app
-Descripción
+Permite a las empresas registrar las calificaciones y comentarios de los candidatos desde la aplicación móvil.
 
