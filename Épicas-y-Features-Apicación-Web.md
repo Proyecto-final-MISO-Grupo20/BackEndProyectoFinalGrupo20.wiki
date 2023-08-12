@@ -29,13 +29,13 @@ Se debe realizar el control contable y legal dado que se pueden presentar acuerd
 ## Épica 3: Evaluación de Desempeño
 
 ### Feature 1: Evaluación periódica de desempeño de los candidatos
-Descripción
+El sistema debe tener evaluaciones periódicas del desempeño de los candidatos en las empresas para asegurar que el proceso de selección fue efectivo.
 
 ### Feature 2: Registro de calificaciones y comentarios de las empresas contratantes
-Descripción
+Las empresas deben poder dar retroalimentación del desempeño de los candidatos para evidenciar el aporte e integración que han tenido con el equipo de trabajo. 
 
 ### Feature 3: Sugerencia de cursos cortos para mejorar habilidades técnicas
-Descripción
+Para todos los candidatos, según los resultados de las pruebas realizadas, la plataforma debe recomendar cursos cortos que fortalezcan el conocimiento en las áreas donde se evidencian falencias. 
 
 ## Épica 4: Gestión de pruebas a candidatos
 
