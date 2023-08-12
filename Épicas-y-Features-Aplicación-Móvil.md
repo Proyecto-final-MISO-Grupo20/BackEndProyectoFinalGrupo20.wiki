@@ -4,7 +4,7 @@
 Permite a los candidatos registrarse en la aplicación móvil para acceder a las funcionalidades de la aplicación. Esta característica garantiza que solo los candidatos registrados puedan utilizar los servicios de la aplicación, manteniendo así la seguridad y confiabilidad de la plataforma.
 
 ### Feature 2: Consulta de entrevistas programadas y resultados desde la app
-Permite a los candidatos ver las entrevistas que han sido programadas y los resultados de las mismas.
+Esta funcionalidad ofrece a los candidatos la posibilidad de visualizar todas las entrevistas que han sido programadas por el equipo de reclutamiento, así como también de acceder a los resultados de las mismas.
 
 ### Feature 3: Realización de pruebas psicológicas desde la app
 Permite a los candidatos realizar pruebas psicológicas desde la aplicación móvil.
