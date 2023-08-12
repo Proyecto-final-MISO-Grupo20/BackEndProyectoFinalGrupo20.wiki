@@ -1,7 +1,7 @@
 ## Épica 1: Interacción con Candidatos
 
 ### Feature 1: Registro de candidatos desde la app
-Permite a los candidatos registrarse en la aplicación móvil para acceder a las funcionalidades de la aplicación.
+Permite a los candidatos registrarse en la aplicación móvil para acceder a las funcionalidades de la aplicación. Esta característica garantiza que solo los candidatos registrados puedan utilizar los servicios de la aplicación, manteniendo así la seguridad y confiabilidad de la plataforma.
 
 ### Feature 2: Consulta de entrevistas programadas y resultados desde la app
 Permite a los candidatos ver las entrevistas que han sido programadas y los resultados de las mismas.
