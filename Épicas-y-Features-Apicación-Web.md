@@ -15,13 +15,16 @@ El modulo de proyectos, debe permitir integrar a los candidatos, empleados nuevo
 ## Épica 2: Gestión de Contratos y Pagos
 
 ### Feature 1: Generación automática de documentos legales y acuerdos de confidencialidad
-Descripción
+
+De acuerdo con condiciones legales específicas, se requiere que los documentos legales se generen de manera automática, así mismo, que las partes acepten o rechacen dichos acuerdos antes de proceder con cobros y pagos pertinentes.
 
 ### Feature 2: Registro de horas trabajadas y generación de cuentas de cobro y pagos automáticos
-Descripción
+
+Se debe realizar el registro de horas trabajadas, con lo cual se debe generar automáticamente una cuenta de cobro y posteriormente un pago automático si cumple con las condiciones necesarias y la información es correcta. 
 
 ### Feature 3: Control contable y legal de contratos, cobros y pagos
-Descripción
+
+Se debe realizar el control contable y legal dado que se pueden presentar acuerdos con diferentes marcos legales dependiendo de la región y/o país, así mismo se tiene en cuenta el cambio de moneda a la hora de realizar los cobros y pagos.
 
 ## Épica 3: Evaluación de Desempeño
 
