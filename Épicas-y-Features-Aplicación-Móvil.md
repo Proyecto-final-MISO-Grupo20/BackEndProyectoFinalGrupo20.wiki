@@ -6,8 +6,8 @@ Permite a los candidatos registrarse en la aplicación móvil para acceder a las
 ### Feature 2: Consulta de entrevistas programadas y resultados desde la app
 Permite a los candidatos ver las entrevistas que han sido programadas y los resultados de las mismas.
 
-### Feature 3: Realización de pruebas sicológicas desde la app
-Permite a los candidatos realizar pruebas sicológicas desde la aplicación móvil.
+### Feature 3: Realización de pruebas psicológicas desde la app
+Permite a los candidatos realizar pruebas psicológicas desde la aplicación móvil.
 
 ## Épica 2: Interacción con Empresas
 
