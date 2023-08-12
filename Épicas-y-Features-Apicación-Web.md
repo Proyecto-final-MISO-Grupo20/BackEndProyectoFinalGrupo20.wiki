@@ -1,5 +1,3 @@
-# Épicas de la Aplicación Web
-
 ## Épica 1: Selección de Candidatos
 
 ### Feature 1: Búsqueda de candidatos por habilidades técnicas y blandas
