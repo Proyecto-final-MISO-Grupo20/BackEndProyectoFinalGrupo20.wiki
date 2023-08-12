@@ -40,15 +40,18 @@ Para todos los candidatos, según los resultados de las pruebas realizadas, la p
 ## Épica 4: Gestión de pruebas a candidatos
 
 ### Feature 1: Creación de escenarios de prueba en la nube de forma automática
-Descripción
+
+Se debe proveer de manera automática la infraestructura necesaria al momento en que el candidato va a tomar la prueba en línea.
 
 ### Feature 2: Calificación automática de pruebas técnicas y psicológicas
-Descripción
+
+La calificación de las pruebas se debe generar de manera automática de acuerdo con los parámetros estandarizados en las pruebas presentadas con previo conocimiento de respuestas correctas e incorrectas y el puntaje asignado.
 
 ### Feature 3: Eliminación automática de infraestructura utilizada después de la prueba
-Descripción
+
+Una vez la prueba es tomada por parte del candidato y los resultados generados automáticamente y de manera correcta, se debe eliminar la infraestructura implementada para realizar la prueba, esto debe ocurrir de manera automática.
 
 ### Feature 4: Implementación de medidas de seguridad para evitar la suplantación de identidad durante las pruebas
-Descripción
 
+Se deben implementar estrategias para evitar la suplantación durante la presentación de las pruebas de selección, estas estrategias incluyen el acceso a la cámara, patrones en el teclado, entre otras.
 
