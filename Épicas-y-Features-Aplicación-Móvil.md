@@ -7,12 +7,12 @@ Permite a los candidatos registrarse en la aplicación móvil para acceder a las
 Esta funcionalidad ofrece a los candidatos la posibilidad de visualizar todas las entrevistas que han sido programadas por el equipo de reclutamiento, así como también de acceder a los resultados de las mismas.
 
 ### Feature 3: Realización de pruebas psicológicas desde la app
-Permite a los candidatos realizar pruebas psicológicas desde la aplicación móvil.
+Permite a los candidatos realizar pruebas psicológicas desde la comodidad de sus dispositivos móviles.
 
 ## Épica 2: Interacción con Empresas
 
 ### Feature 1: Registro de empresas desde la app
-Permite a las empresas registrarse en la aplicación móvil para acceder a las funcionalidades de la aplicación.
+Permite a las empresas registrarse por medio de la aplicación móvil para acceder a las funcionalidades de la aplicación.
 
 ### Feature 2: Creación de proyectos y asignación de candidatos desde la app
 Permite a las empresas crear proyectos y asignar candidatos a los mismos desde la aplicación móvil.
