@@ -43,9 +43,11 @@ Cómo afecta la arquitectura  | Se debe incluir las tecnologías en una arquitec
 
 ## Requisitos de calidad
 
-ID  | Desempeño | Versión | 1
-------------- | ------------- | -------------| -------------
-**Fuente**  | **Estímulo** | **Artefacto** | **Ambiente**
----------  | --------- | --------- | ---------
+ID  | Desempeño
+------------- | -------------
+**Fuente** | **Estímulo**
+Candidato | Responder preguntas de la prueba de manera consecutiva
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
 **Respuesta** | **Medida de la respuesta**
--------- | -------- 
+Recálculo de preguntas teóricas y realizar la adaptación de preguntas de acuerdo al nivel de conocimientos | en menos 0.5 segundos.
