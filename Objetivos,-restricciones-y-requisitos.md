@@ -46,7 +46,7 @@ Cómo afecta la arquitectura  | Se debe incluir las tecnologías en una arquitec
 ID  | Desempeño
 ------------- | -------------
 **Fuente** | **Estímulo**
-Candidato | Responder preguntas de la prueba de manera consecutiva
+Candidato | Responder preguntas de la prueba técnica de manera consecutiva
 **Artefacto** | **Ambiente**
 Sistema | En operación normal
 **Respuesta** | **Medida de la respuesta**
