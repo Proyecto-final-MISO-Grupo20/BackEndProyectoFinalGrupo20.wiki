@@ -51,3 +51,75 @@ Candidato | Responder preguntas de la prueba técnica de manera consecutiva
 Sistema | En operación normal
 **Respuesta** | **Medida de la respuesta**
 Recálculo de preguntas teóricas y realizar la adaptación de preguntas de acuerdo al nivel de conocimientos | en menos 0.5 segundos.
+
+ID  | Desempeño
+------------- | -------------
+**Fuente** | **Estímulo**
+Candidato | Responder a una pregunta de la prueba
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
+**Respuesta** | **Medida de la respuesta**
+La evaluación de una pregunta | en menos de 0.3 segundos.
+
+ID  | Desempeño
+------------- | -------------
+**Fuente** | **Estímulo**
+Candidato | Más de 30 candidatos tomando pruebas en la plataforma
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
+**Respuesta** | **Medida de la respuesta**
+El sistema debe poder atender pruebas de usuarios concurrentes | entre 30 y 100 usuarios concurrentes
+
+ID  | Desempeño
+------------- | -------------
+**Fuente** | **Estímulo**
+Candidato | Ingreso normal de usuarios a los sistemas de ABC Jobs
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
+**Respuesta** | **Medida de la respuesta**
+El sistema de pruebas debe estar disponible para usuarios de todas partes del mundo. | 7x24x365
+
+ID  | Desempeño
+------------- | -------------
+**Fuente** | **Estímulo**
+Candidato | Cambio de idioma de la plataforma
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
+**Respuesta** | **Medida de la respuesta**
+Los usuarios deben poder configurar la herramienta en el idioma de su preferencia. |  en menos de 0.5 segundos.
+
+ID  | Desempeño
+------------- | -------------
+**Fuente** | **Estímulo**
+Empresas | Cambio en los algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para clasificación de candidatos.
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
+**Respuesta** | **Medida de la respuesta**
+Se pueden adicionar o cambiar nuevos algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para la clasificación de los candidatos. |  en menos de 2 horas.
+
+ID  | Seguridad: Privacidad
+------------- | -------------
+**Fuente** | **Estímulo**
+Empresas | Visualización de recursos que trabajan en un proyecto de su empresa.
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
+**Respuesta** | **Medida de la respuesta**
+Se debe garantizar que la información de los recursos que trabajan en un proyecto solo puede ser vista y gestionada por el cliente. |  en menos de 0.5 seg.
+
+ID  | Seguridad: Privacidad
+------------- | -------------
+**Fuente** | **Estímulo**
+Empresas | Consulta de pruebas técnicas y psicológicas de candidatos.
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
+**Respuesta** | **Medida de la respuesta**
+Se debe garantizar que los datos como pruebas técnicas y psicológicas solo puedan ser consultados por las personas autorizadas en ABC para tal fin |  en menos de 0.5 seg.
+
+ID  | Seguridad: Privacidad
+------------- | -------------
+**Fuente** | **Estímulo**
+Candidato | Presentación de pruebas técnicas
+**Artefacto** | **Ambiente**
+Sistema | En operación normal
+**Respuesta** | **Medida de la respuesta**
+Durante las pruebas técnicas presentadas por las personas, se deberán utilizar diferentes estrategias, como tener la cámara prendida, detectar patrones de tecleado y digitación de la persona, leer textos sugeridos por la aplicación de forma aleatoria. |  Durante la presentación de la prueba.
