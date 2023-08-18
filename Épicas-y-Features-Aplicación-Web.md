@@ -76,6 +76,12 @@ Se deben implementar estrategias para evitar la suplantación durante la present
 
 ### Feature 5: Registro de resultado de una prueba técnica a un candidato
 
+La empresa debe poder registrar el resultado de las pruebas presentadas.
+
+### Feature 5: Consulta de resultados de las pruebas tecnicas y psicologicas. 
+
+Esta funcionalidad permite a los candidatos y a las empresas consultar los resultados de las pruebas técnicas y psicológicas
+
 ## Épica 7: Entrevistas
 
 ### Feature 1: Agendamiento de entrevistas
