@@ -19,10 +19,18 @@ La Aplicación debe contener exámenes que según las preguntas que el candidato
 ### Feature 3: Evaluación de habilidades blandas y personalidad de los candidatos
 El modulo de preguntas debe estar en la capacidad de medir las habilidades blandas y personalidad de los candidatos para garantizar la adaptación con el equipo de trabajo. 
 
-### Feature 4: Creación de grupos de trabajo con candidatos seleccionados
-El modulo de proyectos, debe permitir integrar a los candidatos, empleados nuevos y funcionarios externos de ABC a los distintos proyectos que tenga la empresa. 
+## Épica 3: Selección de Candidatos
 
-## Épica 3: Gestión de Contratos y Pagos
+### Feature 1: Registro de empleados actuales con posibilidad de participar en proyectos
+
+
+### Feature 2: Funcionalidad de creación de proyectos a empresas
+
+El módulo de proyectos, debe permitir integrar a los candidatos, empleados nuevos y funcionarios externos de ABC a los distintos proyectos que tenga la empresa. 
+
+
+
+## Épica 4: Gestión de Contratos y Pagos
 
 ### Feature 1: Generación automática de documentos legales y acuerdos de confidencialidad
 
@@ -36,7 +44,7 @@ Se debe realizar el registro de horas trabajadas, con lo cual se debe generar au
 
 Se debe realizar el control contable y legal dado que se pueden presentar acuerdos con diferentes marcos legales dependiendo de la región y/o país, así mismo se tiene en cuenta el cambio de moneda a la hora de realizar los cobros y pagos.
 
-## Épica 4: Evaluación de Desempeño
+## Épica 5: Evaluación de Desempeño
 
 ### Feature 1: Evaluación periódica de desempeño de los candidatos
 El sistema debe tener evaluaciones periódicas del desempeño de los candidatos en las empresas para asegurar que el proceso de selección fue efectivo.
@@ -47,7 +55,7 @@ Las empresas deben poder dar retroalimentación del desempeño de los candidatos
 ### Feature 3: Sugerencia de cursos cortos para mejorar habilidades técnicas
 Para todos los candidatos, según los resultados de las pruebas realizadas, la plataforma debe recomendar cursos cortos que fortalezcan el conocimiento en las áreas donde se evidencian falencias. 
 
-## Épica 5: Gestión de pruebas a candidatos
+## Épica 6: Gestión de pruebas a candidatos
 
 ### Feature 1: Creación de escenarios de prueba en la nube de forma automática
 
