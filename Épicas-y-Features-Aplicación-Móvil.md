@@ -18,17 +18,37 @@ Permite a las empresas registrarse por medio de la aplicación móvil para acced
 Permite a las empresas crear proyectos y asignar candidatos a los mismos desde la aplicación móvil.
 
 ### Feature 3: Consulta de contratos y pagos desde la app
-Permite a las empresas consultar los contratos y pagos asociados a los proyectos desde la aplicación móvil.
+Permite a las empresas consultar los contratos y pagos asociados a los proyectos desde la Aplicación móvil.
 
 ## Épica 3: Evaluación de Desempeño
 
-### Feature 1: Evaluación periódica de desempeño de los candidatos desde la app
+### Feature 1: Evaluación periódica de desempeño de los candidatos desde la App
 Permite a las empresas realizar evaluaciones periódicas del desempeño de los candidatos desde la aplicación móvil.
 
 ### Feature 2: Funcionalidad que permite a las empresas calificar a las personas contratas
 
 Las empresas deben poder dar retroalimentación del desempeño de los candidatos para evidenciar el aporte e integración que han tenido con el equipo de trabajo.
 
-### Feature 3: Registro de resultado de una prueba técnica a un candidato
+## Épica 4: Gestión de pruebas a candidatos
+
+### Feature 1: Registro de resultado de una prueba técnica a un candidato desde la App
+
+## Épica 5: Entrevistas
+
+### Feature 1: Agendamiento de entrevistas
+
+Se debe permitir agendar entrevistas entre los candidatos, empleados y funcionarios de ABC.
+
+### Feature 2: Consulta de entrevistas programadas
+
+Debe haber un modulo para ver todas las entrevistas en las que este involucrado el usuario.
+
+### Feature 3: Resultado de entrevistas
+
+Debe existir una opción que permitar agregar el resultado de una entrevista junto a su detalle.
+
+### Feature 4: Consulta resultados de  entrevistas
+
+Un usuario debe poder consultar los detalles y resultados de una entrevista en la que participo.
 
 
