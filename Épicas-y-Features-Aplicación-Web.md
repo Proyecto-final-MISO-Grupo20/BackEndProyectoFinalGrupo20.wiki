@@ -40,7 +40,7 @@ De acuerdo con condiciones legales específicas, se requiere que los documentos 
 
 Se debe realizar el registro de horas trabajadas, con lo cual se debe generar automáticamente una cuenta de cobro y posteriormente un pago automático si cumple con las condiciones necesarias y la información es correcta. 
 
-### Feature 4: Control contable y legal de contratos, cobros y pagos
+### Feature 3: Control contable y legal de contratos, cobros y pagos
 
 Se debe realizar el control contable y legal dado que se pueden presentar acuerdos con diferentes marcos legales dependiendo de la región y/o país, así mismo se tiene en cuenta el cambio de moneda a la hora de realizar los cobros y pagos.
 
