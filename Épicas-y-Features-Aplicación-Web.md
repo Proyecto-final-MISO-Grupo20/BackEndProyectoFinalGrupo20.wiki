@@ -75,3 +75,22 @@ Una vez la prueba es tomada por parte del candidato y los resultados generados a
 Se deben implementar estrategias para evitar la suplantación durante la presentación de las pruebas de selección, estas estrategias incluyen el acceso a la cámara, patrones en el teclado, entre otras.
 
 ### Feature 5: Registro de resultado de una prueba técnica a un candidato
+
+## Épica 7: Entrevistas
+
+### Feature 1: Agendamiento de entrevistas
+
+Se debe permitir agendar entrevistas entre los candidatos, empleados y funcionarios de ABC.
+
+### Feature 2: Consulta de entrevistas programadas
+
+Debe haber un modulo para ver todas las entrevistas en las que este involucrado el usuario.
+
+### Feature 3: Resultado de entrevistas
+
+Debe existir una opción que permitar agregar el resultado de una entrevista junto a su detalle.
+
+### Feature 4: Consulta resultados de  entrevistas
+
+Un usuario debe poder consultar los detalles y resultados de una entrevista en la que participo.
+
