@@ -19,7 +19,7 @@ La Aplicación debe contener exámenes que según las preguntas que el candidato
 ### Feature 3: Evaluación de habilidades blandas y personalidad de los candidatos
 El modulo de preguntas debe estar en la capacidad de medir las habilidades blandas y personalidad de los candidatos para garantizar la adaptación con el equipo de trabajo. 
 
-## Épica 3: Selección de Candidatos
+## Épica 3: Gestión de proyectos
 
 ### Feature 1: Registro de empleados actuales con posibilidad de participar en proyectos
 
