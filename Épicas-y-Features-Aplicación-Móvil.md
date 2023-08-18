@@ -25,6 +25,7 @@ Permite a las empresas consultar los contratos y pagos asociados a los proyectos
 ### Feature 1: Evaluación periódica de desempeño de los candidatos desde la app
 Permite a las empresas realizar evaluaciones periódicas del desempeño de los candidatos desde la aplicación móvil.
 
-### Feature 2: Registro de calificaciones y comentarios de las empresas contratantes desde la app
-Permite a las empresas registrar las calificaciones y comentarios de los candidatos desde la aplicación móvil.
+### Feature 2: Funcionalidad que permite a las empresas calificar a las personas contratas
+
+Las empresas deben poder dar retroalimentación del desempeño de los candidatos para evidenciar el aporte e integración que han tenido con el equipo de trabajo.
 
