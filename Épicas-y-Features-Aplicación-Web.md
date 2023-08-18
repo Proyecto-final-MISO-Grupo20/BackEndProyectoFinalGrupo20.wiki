@@ -36,7 +36,7 @@ Se debe realizar el registro de horas trabajadas, con lo cual se debe generar au
 
 Se debe realizar el control contable y legal dado que se pueden presentar acuerdos con diferentes marcos legales dependiendo de la región y/o país, así mismo se tiene en cuenta el cambio de moneda a la hora de realizar los cobros y pagos.
 
-## Épica 3: Evaluación de Desempeño
+## Épica 4: Evaluación de Desempeño
 
 ### Feature 1: Evaluación periódica de desempeño de los candidatos
 El sistema debe tener evaluaciones periódicas del desempeño de los candidatos en las empresas para asegurar que el proceso de selección fue efectivo.
