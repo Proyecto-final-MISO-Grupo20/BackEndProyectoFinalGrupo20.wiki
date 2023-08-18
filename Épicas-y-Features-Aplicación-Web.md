@@ -1,4 +1,14 @@
-## Épica 1: Selección de Candidatos
+## Épica 1: Interacción con Usuarios
+
+### Feature 1: Registro de candidatos desde la web
+
+Permite a los candidatos registrarse en la aplicación web para acceder a las funcionalidades de la aplicación. Esta característica garantiza que solo los candidatos registrados puedan utilizar los servicios de la aplicación, manteniendo así la seguridad y confiabilidad de la plataforma.
+
+### Feature 2: Registro de empresas desde la web
+
+Permite a las empresas registrarse por medio de la aplicación web para acceder a las funcionalidades de la aplicación. Esta característica garantiza que solo las empresas registrados puedan utilizar los servicios de la aplicación, manteniendo así la seguridad y confiabilidad de la plataforma.
+
+## Épica 2: Selección de Candidatos
 
 ### Feature 1: Búsqueda de candidatos por habilidades técnicas y blandas
 Debe haber un modulo que permita navegar entre los distintos candidatos permitiendo filtrarlos por sus distintas habilidades y características. 
@@ -12,7 +22,7 @@ El modulo de preguntas debe estar en la capacidad de medir las habilidades bland
 ### Feature 4: Creación de grupos de trabajo con candidatos seleccionados
 El modulo de proyectos, debe permitir integrar a los candidatos, empleados nuevos y funcionarios externos de ABC a los distintos proyectos que tenga la empresa. 
 
-## Épica 2: Gestión de Contratos y Pagos
+## Épica 3: Gestión de Contratos y Pagos
 
 ### Feature 1: Generación automática de documentos legales y acuerdos de confidencialidad
 
@@ -22,7 +32,7 @@ De acuerdo con condiciones legales específicas, se requiere que los documentos 
 
 Se debe realizar el registro de horas trabajadas, con lo cual se debe generar automáticamente una cuenta de cobro y posteriormente un pago automático si cumple con las condiciones necesarias y la información es correcta. 
 
-### Feature 3: Control contable y legal de contratos, cobros y pagos
+### Feature 4: Control contable y legal de contratos, cobros y pagos
 
 Se debe realizar el control contable y legal dado que se pueden presentar acuerdos con diferentes marcos legales dependiendo de la región y/o país, así mismo se tiene en cuenta el cambio de moneda a la hora de realizar los cobros y pagos.
 
@@ -37,7 +47,7 @@ Las empresas deben poder dar retroalimentación del desempeño de los candidatos
 ### Feature 3: Sugerencia de cursos cortos para mejorar habilidades técnicas
 Para todos los candidatos, según los resultados de las pruebas realizadas, la plataforma debe recomendar cursos cortos que fortalezcan el conocimiento en las áreas donde se evidencian falencias. 
 
-## Épica 4: Gestión de pruebas a candidatos
+## Épica 5: Gestión de pruebas a candidatos
 
 ### Feature 1: Creación de escenarios de prueba en la nube de forma automática
 
@@ -54,4 +64,3 @@ Una vez la prueba es tomada por parte del candidato y los resultados generados a
 ### Feature 4: Implementación de medidas de seguridad para evitar la suplantación de identidad durante las pruebas
 
 Se deben implementar estrategias para evitar la suplantación durante la presentación de las pruebas de selección, estas estrategias incluyen el acceso a la cámara, patrones en el teclado, entre otras.
-
