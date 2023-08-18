@@ -49,7 +49,8 @@ Se debe realizar el control contable y legal dado que se pueden presentar acuerd
 ### Feature 1: Evaluación periódica de desempeño de los candidatos
 El sistema debe tener evaluaciones periódicas del desempeño de los candidatos en las empresas para asegurar que el proceso de selección fue efectivo.
 
-### Feature 2: Registro de calificaciones y comentarios de las empresas contratantes
+### Feature 2: Funcionalidad que permite a las empresas calificar a las personas contratas
+
 Las empresas deben poder dar retroalimentación del desempeño de los candidatos para evidenciar el aporte e integración que han tenido con el equipo de trabajo. 
 
 ### Feature 3: Sugerencia de cursos cortos para mejorar habilidades técnicas
@@ -72,3 +73,5 @@ Una vez la prueba es tomada por parte del candidato y los resultados generados a
 ### Feature 4: Implementación de medidas de seguridad para evitar la suplantación de identidad durante las pruebas
 
 Se deben implementar estrategias para evitar la suplantación durante la presentación de las pruebas de selección, estas estrategias incluyen el acceso a la cámara, patrones en el teclado, entre otras.
+
+### Feature 5: Registro de resultado de una prueba técnica a un candidato
