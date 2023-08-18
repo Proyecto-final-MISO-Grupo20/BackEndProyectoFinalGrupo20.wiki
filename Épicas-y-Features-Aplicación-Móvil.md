@@ -11,13 +11,10 @@ Permite a los candidatos realizar pruebas psicológicas desde la comodidad de su
 
 ## Épica 2: Interacción con Empresas
 
-### Feature 1: Registro de empresas desde la app
-Permite a las empresas registrarse por medio de la aplicación móvil para acceder a las funcionalidades de la aplicación.
-
-### Feature 2: Creación de proyectos y asignación de candidatos desde la app
+### Feature 1: Creación de proyectos y asignación de candidatos desde la app
 Permite a las empresas crear proyectos y asignar candidatos a los mismos desde la aplicación móvil.
 
-### Feature 3: Consulta de contratos y pagos desde la app
+### Feature 2: Consulta de contratos y pagos desde la app
 Permite a las empresas consultar los contratos y pagos asociados a los proyectos desde la Aplicación móvil.
 
 ## Épica 3: Evaluación de Desempeño
