@@ -30,6 +30,13 @@ Las empresas deben poder dar retroalimentación del desempeño de los candidatos
 
 ### Feature 1: Registro de resultado de una prueba técnica a un candidato desde la App
 
+Esta funcionalidad le permite a las empresas registrar los resultados de las pruebas técnicas a los candidatos.
+
+### Feature 2: Consulta de resultado de las pruebas técnicas y psicológicas
+
+Esta funcionalidad permite a los candidatos y a las empresas consultar los resultados de las pruebas técnicas y psicológicas.
+ 
+
 ## Épica 5: Entrevistas
 
 ### Feature 1: Agendamiento de entrevistas
