@@ -29,3 +29,6 @@ Permite a las empresas realizar evaluaciones periódicas del desempeño de los c
 
 Las empresas deben poder dar retroalimentación del desempeño de los candidatos para evidenciar el aporte e integración que han tenido con el equipo de trabajo.
 
+### Feature 5: Registro de resultado de una prueba técnica a un candidato
+
+
