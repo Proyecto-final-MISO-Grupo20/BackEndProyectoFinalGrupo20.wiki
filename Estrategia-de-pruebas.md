@@ -1,1 +1,0 @@
-### Enlace a Documento de estrategia de pruebas: [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/ESn7Xpq4IdRHhu7lcNMaTkUBNy8fmCW-2P7QUI4sBAmgDQ?e=QOJgcv)
