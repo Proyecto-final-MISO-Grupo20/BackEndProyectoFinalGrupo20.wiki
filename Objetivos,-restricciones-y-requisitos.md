@@ -5,7 +5,6 @@ Objetivo de negocio  | Aumentar la presencia de ABC en más países.
 Tiempo de cumplimiento  | 5 años
 Mejora esperada al negocio  | Convertirse en uno de los 5 proveedores de recursos más importante en Latino América
 Cómo afecta la arquitectura  | Mayor eficiencia en los procesos de la empresa
- | Mayor número de clientes atendidos a través de los sistemas de ABC.
 
 Objetivo de negocio  | Aumentar el número de recursos en técnicos y de empresas a nivel mundial en la base de datos de ABC.
 ------------- | -------------
