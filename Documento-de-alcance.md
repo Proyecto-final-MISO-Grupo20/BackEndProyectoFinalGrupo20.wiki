@@ -1,0 +1,1 @@
+### Enlace al Documento de alcance: [EDT](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EfXZrKHAI-VBjOmhSrXXbJ4B-fmY5aeKjHeoc4Mlyti1bA?e=CRr0KW)
