@@ -1,0 +1,1 @@
+Enlace a Documento Visión de arquitectura:
