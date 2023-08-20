@@ -70,7 +70,7 @@ Sistema | En operación normal
 **Respuesta** | **Medida de la respuesta**
 El sistema debe poder atender pruebas de usuarios concurrentes | entre 30 y 100 usuarios concurrentes
 
-ID  | Desempeño
+ID  | Disponibilidad
 ------------- | -------------
 **Fuente** | **Estímulo**
 Candidato | Ingreso normal de usuarios a los sistemas de ABC Jobs
@@ -79,7 +79,7 @@ Sistema | En operación normal
 **Respuesta** | **Medida de la respuesta**
 El sistema de pruebas debe estar disponible para usuarios de todas partes del mundo. | 7x24x365
 
-ID  | Desempeño
+ID  | Usabilidad
 ------------- | -------------
 **Fuente** | **Estímulo**
 Candidato | Cambio de idioma de la plataforma
@@ -88,7 +88,7 @@ Sistema | En operación normal
 **Respuesta** | **Medida de la respuesta**
 Los usuarios deben poder configurar la herramienta en el idioma de su preferencia. |  en menos de 0.5 segundos.
 
-ID  | Desempeño
+ID  | Mantenibilidad: Facilidad de modificación
 ------------- | -------------
 **Fuente** | **Estímulo**
 Empresas | Cambio en los algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para clasificación de candidatos.
@@ -115,7 +115,7 @@ Sistema | En operación normal
 **Respuesta** | **Medida de la respuesta**
 Se debe garantizar que los datos como pruebas técnicas y psicológicas solo puedan ser consultados por las personas autorizadas en ABC para tal fin |  en menos de 0.5 seg.
 
-ID  | Seguridad: Privacidad
+ID  | Seguridad: autenticación e identificación
 ------------- | -------------
 **Fuente** | **Estímulo**
 Candidato | Presentación de pruebas técnicas
